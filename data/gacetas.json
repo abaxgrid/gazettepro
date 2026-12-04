@@ -1,6 +1,32 @@
 {
  "gacetas": [
   {
+   "numero": 7094,
+   "url": "http://www.gacetaoficial.gob.ve/gacetas/7094",
+   "tipo": "EXTRAORDINARIA",
+   "titulo": "GACETA OFICIAL",
+   "fecha": "2026-11-19",
+   "paginas": [
+    1,
+    40
+   ],
+   "estado": "PUBLICADO",
+   "sumarios": [
+    {
+     "organo": "ASAMBLEA NACIONAL",
+     "ente": "",
+     "titulo": "Ley Orgánica de Reforma Parcial de la Ley Orgánica del Sistema y Servicio Eléctrico.",
+     "paginas": [
+      1,
+      38
+     ]
+    }
+   ],
+   "pdf": "http://www.gacetaoficial.gob.ve/storage/2026/7094-2026-11-19-EXTRAORDINARIA.pdf",
+   "advertencia": false,
+   "visto": "2026-12-04T07:52Z"
+  },
+  {
    "numero": 7090,
    "url": "http://www.gacetaoficial.gob.ve/gacetas/7090",
    "tipo": "EXTRAORDINARIA",
@@ -1221,6 +1247,6 @@
   }
  },
  "fuente": "http://www.gacetaoficial.gob.ve",
- "actualizado": "2026-12-03T07:09Z",
+ "actualizado": "2026-12-04T07:53Z",
  "nota": "Semilla creada desde el calendario guardado el 21-11-2026; la tarea programada completa los sumarios."
 }
