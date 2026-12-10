@@ -508,8 +508,10 @@ section[id]{scroll-margin-top:calc(env(safe-area-inset-top,0px) + 66px)}
     try{localStorage.setItem('abax-lang',l);}catch(e){}
   }
   var saved=null; try{saved=localStorage.getItem('abax-lang');}catch(e){}
-  var nl=(navigator.language||'es').slice(0,2);
-  set(saved||(nl==='en'||nl==='pt'?nl:'es'));
+  var L=['es','en','pt'], q=null; try{q=(new URLSearchParams(location.search).get('lang')||'').toLowerCase();}catch(e){}
+  var ns=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'']).map(function(x){return String(x).slice(0,2).toLowerCase();});
+  var nl=ns.filter(function(n){return L.indexOf(n)>=0;})[0]||'es';
+  set(L.indexOf(q)>=0?q:(saved&&L.indexOf(saved)>=0?saved:nl));
   btns.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set);});});
   document.getElementById('y').textContent=new Date().getFullYear();
 })();
