@@ -1,6 +1,32 @@
 {
  "gacetas": [
   {
+   "numero": 7116,
+   "url": "http://www.gacetaoficial.gob.ve/gacetas/7116",
+   "tipo": "EXTRAORDINARIA",
+   "titulo": "GACETA OFICIAL",
+   "fecha": "2026-12-21",
+   "paginas": [
+    1,
+    8
+   ],
+   "estado": "PUBLICADO",
+   "sumarios": [
+    {
+     "organo": "PRESIDENCIA DE LA REPÚBLICA",
+     "ente": "",
+     "titulo": "Decreto N° 5.476, mediante el cual se concede indulto presidencial a las ciudadanas y ciudadanos que en él se mencionan.-(Se reimprime por fallas en los originales).",
+     "paginas": [
+      1,
+      7
+     ]
+    }
+   ],
+   "pdf": "http://www.gacetaoficial.gob.ve/storage/2026/7116-2026-12-21-EXTRAORDINARIA.pdf",
+   "advertencia": false,
+   "visto": "2026-12-29T07:00Z"
+  },
+  {
    "numero": 43512,
    "url": "http://www.gacetaoficial.gob.ve/gacetas/43512",
    "tipo": "ORDINARIA",
@@ -3855,6 +3881,6 @@
   }
  },
  "fuente": "http://www.gacetaoficial.gob.ve",
- "actualizado": "2026-12-28T22:24Z",
+ "actualizado": "2026-12-29T07:01Z",
  "nota": "Semilla creada desde el calendario guardado el 21-11-2026; la tarea programada completa los sumarios."
 }
