@@ -5536,7 +5536,7 @@ const IAE_RATES = {"updated": "2026-11-30", "unit": {"Guacara": "veces el tipo d
 document.addEventListener("click", e => { const b = e.target.closest("[data-adds]"); if (!b) return; const g = b.dataset.adds;
   if (g.startsWith("tool:")) { select("tools"); const c = document.querySelector(`[data-tool="${g.slice(5)}"]`); if (c) c.click(); } else goTo(g); });
 // deep link to a Tools panel: …#tl-bills, …#tl-legis
-function toolHash() { const id = decodeURIComponent(location.hash.slice(1)); if (!/^tl-[a-z]+$/.test(id)) return; const c = document.querySelector(`[data-tool="${id}"]`); if (!c) return; select("tools"); c.click(); }
+function toolHash() { const id = decodeURIComponent(location.hash.slice(1)); if (!/^tl-[a-z0-9]+$/.test(id)) return; const c = document.querySelector(`[data-tool="${id}"]`); if (!c) return; select("tools"); c.click(); }
 addEventListener("hashchange", toolHash); setTimeout(toolHash, 300);
 
 /* bill translations: fetched only in EN/PT, then filled into their slots */
