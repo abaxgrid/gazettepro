@@ -1,0 +1,358 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AbaxGrid//GazettePro//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SENIAT 2027 · RIF …3
+X-WR-TIMEZONE:America/Caracas
+BEGIN:VEVENT
+UID:seniat-2027-3-20270113-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270120-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270129-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:SENIAT · Declaración anual de ISLR\, ejercicio 2026
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · Declaración anual de ISLR\, ejercicio 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270202-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270217-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270303-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270329-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15)
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270408-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270427-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270513-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270525-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270603-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270618-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270709-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270720-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270805-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270820-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270903-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20270928-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20270929
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20271008-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20271022-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20271105-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20271118-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20271208-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 16 al fin de mes) · ISLR estimada (porciones) · Retenciones de ISLR
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-3-20271228-es@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · IVA\, anticipos de ISLR\, IGTF y retenciones de IVA (operaciones del 1 al 15) · Declaración de ISLR\, ejercicios irregulares
+END:VALARM
+END:VEVENT
+END:VCALENDAR

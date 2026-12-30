@@ -1,0 +1,358 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AbaxGrid//GazettePro//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SENIAT 2027 · RIF …2
+X-WR-TIMEZONE:America/Caracas
+BEGIN:VEVENT
+UID:seniat-2027-2-20270111-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270122-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270215-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270226-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270309-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:SENIAT · Annual income tax return\, fiscal year 2026
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · Annual income tax return\, fiscal year 2026
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270312-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270330-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th)
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270414-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270423-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270504-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270521-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270609-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270628-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270707-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270722-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270803-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270825-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270907-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270907
+DTEND;VALUE=DATE:20270908
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20270922-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20271007-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20271025-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20271103-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20271125-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20271202-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 16th to month end) · Estimated income tax (instalments) · Income tax withholdings
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:seniat-2027-2-20271217-en@gazettepro
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+DESCRIPTION:Providencia SNAT/2026/000102\, art. 1 (G.O. 43.530)
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:SENIAT · VAT\, income tax advances\, IGTF and VAT withholdings (operations of the 1st to 15th) · Income tax return\, irregular fiscal years
+END:VALARM
+END:VEVENT
+END:VCALENDAR
